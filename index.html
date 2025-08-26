@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships: Green Flags vs Red Flags</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+            border-radius: 2px;
+        }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: all 0.5s ease;
+        }
+
+        .card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #4ecdc4;
+        }
+
+        .card-content p {
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* Animation for images */
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg) saturate(1); }
+            50% { filter: hue-rotate(180deg) saturate(1.5); }
+            100% { filter: hue-rotate(360deg) saturate(1); }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(78, 205, 196, 0.5); }
+            50% { box-shadow: 0 0 30px rgba(255, 107, 107, 0.7), 0 0 40px rgba(78, 205, 196, 0.5); }
+        }
+
+        .animate-hue {
+            animation: hueShift 4s ease-in-out infinite;
+        }
+
+        .animate-glow {
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        /* Voice indicator */
+        .voice-indicator {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 12px;
+            height: 12px;
+            background: #ff6b6b;
+            border-radius: 50%;
+            display: none;
+        }
+
+        .voice-indicator.active {
+            display: block;
+            animation: pulse 1s infinite;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-text {
+            font-size: 1rem;
+            opacity: 0.7;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .cards-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Polygamy Relationships</h1>
+            <p class="subtitle">Green Flags vs Red Flags - Your Path to Healthy Connections</p>
+        </header>
+
+        <section class="section">
+            <h2 class="section-title">Green Flags: Healthy Polygamy</h2>
+            <div class="cards-container">
+                <!-- Green Flag Cards -->
+                <div class="card" onclick="speakText('Consensual agreements where all partners communicate openly and respect boundaries.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/polygamy1/400/200.jpg" alt="Healthy communication in polygamy" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Open Communication</h3>
+                        <p>All partners discuss expectations, boundaries, and feelings honestly without secrets.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('When everyone involved gives enthusiastic consent and understands the relationship structure.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/polygamy2/400/200.jpg" alt="Enthusiastic consent in relationships" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Enthusiastic Consent</h3>
+                        <p>All parties willingly participate and understand the nature of the relationship.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Equal time, attention, and resources distributed fairly among all partners.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/polygamy3/400/200.jpg" alt="Fair resource distribution" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Fair Resource Allocation</h3>
+                        <p>Time, affection, and material resources are shared equitably among all partners.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Supportive environment where jealousy is managed healthily and transformed into compersion.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/polygamy4/400/200.jpg" alt="Healthy jealousy management" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Healthy Jealousy Management</h3>
+                        <p>Partners work through insecurities and celebrate each other's happiness.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Clear agreements on exclusivity, safety, and relationship hierarchy when applicable.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/polygamy5/400/200.jpg" alt="Clear relationship agreements" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Clear Agreements</h3>
+                        <p>Well-defined rules regarding safety, health, and relationship dynamics.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Emotional maturity allowing partners to handle complex relationship dynamics responsibly.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/polygamy6/400/200.jpg" alt="Emotional maturity in relationships" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Emotional Maturity</h3>
+                        <p>Ability to navigate complex emotions and take responsibility for one's actions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Red Flags: Unhealthy Polygamy</h2>
+            <div class="cards-container">
+                <!-- Red Flag Cards -->
+                <div class="card" onclick="speakText('One partner making decisions unilaterally without consulting others.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/redflag1/400/200.jpg" alt="Unilateral decision making" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Secret Decision Making</h3>
+                        <p>Important choices made by one person without group discussion or consent.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Unequal power dynamics where one partner controls resources or manipulates others.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/redflag2/400/200.jpg" alt="Power imbalances in relationships" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Power Imbalance</h3>
+                        <p>One partner dominates through control, manipulation, or unequal resource access.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Coercion or pressure to join against someone's wishes or better judgment.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/redflag3/400/200.jpg" alt="Relationship coercion" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Coercion & Pressure</h3>
+                        <p>Forcing or guilting someone into joining or staying in the relationship.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Withholding information or lying about relationship status to partners.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/redflag4/400/200.jpg" alt="Deception in relationships" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Deception & Secrecy</h3>
+                        <p>Hiding important information or being dishonest about relationship arrangements.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Jealousy expressed as possessiveness, accusations, or controlling behavior rather than healthy communication.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/redflag5/400/200.jpg" alt="Unhealthy jealousy expression" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Toxic Jealousy</h3>
+                        <p>Expressed through possessiveness, accusations, or attempts to control partners.</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="speakText('Ignoring or dismissing concerns about safety, health, or well-being of partners.')">
+                    <div class="voice-indicator"></div>
+                    <img src="https://picsum.photos/seed/redflag6/400/200.jpg" alt="Neglecting partner safety" class="card-image animate-hue animate-glow">
+                    <div class="card-content">
+                        <h3>Safety Neglect</h3>
+                        <p>Disregarding health protocols, safe sex practices, or emotional safety concerns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p class="footer-text">Click on any card to hear AI voices explaining these relationship concepts</p>
+        </footer>
+    </div>
+
+    <script>
+        // Text-to-Speech functionality
+        function speakText(text) {
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            
+            // Add voice indicator
+            const card = event.currentTarget;
+            const indicator = card.querySelector('.voice-indicator');
+            indicator.classList.add('active');
+            
+            // Speak and remove indicator after speaking
+            speechSynthesis.speak(utterance);
+            utterance.onend = () => {
+                indicator.classList.remove('active');
+            };
+        }
+
+        // Initialize random hue shifts for images
+        document.addEventListener('DOMContentLoaded', () => {
+            const images = document.querySelectorAll('.card-image');
+            images.forEach(img => {
+                img.classList.add('animate-hue', 'animate-glow');
+            });
+        });
+
+        // Add click handlers for text content too
+        document.addEventListener('click', (event) => {
+            if (event.target.closest('.card-content')) {
+                const card = event.target.closest('.card');
+                const text = card.querySelector('.card-content').textContent;
+                speakText(text);
+            }
+        });
+    </script>
+</body>
+</html>
